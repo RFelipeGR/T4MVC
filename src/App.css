@@ -1,0 +1,93 @@
+/* Fondo general */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  background: linear-gradient(135deg, #f0f4ff, #e2e8f0);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding-top: 60px;
+}
+
+/* Título principal */
+h1 {
+  font-size: 1.8rem;
+  color: #1a202c;
+  margin-bottom: 20px;
+}
+
+/* Etiquetas y campos */
+label {
+  font-weight: 600;
+  color: #4a5568;
+  margin: 8px 0 4px;
+  display: block;
+}
+
+input[type="date"] {
+  padding: 8px 10px;
+  border: 1px solid #cbd5e0;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  width: 200px;
+  transition: all 0.2s;
+}
+
+input[type="date"]:focus {
+  border-color: #3182ce;
+  box-shadow: 0 0 0 2px rgba(49, 130, 206, 0.3);
+}
+
+/* Botón */
+button {
+  background-color: #3182ce;
+  color: white;
+  font-weight: 600;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  margin-top: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #2b6cb0;
+}
+
+button:disabled {
+  background-color: #a0aec0;
+  cursor: not-allowed;
+}
+
+/* Resultados */
+h2 {
+  margin-top: 30px;
+  font-size: 1.3rem;
+  color: #2d3748;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+  width: 250px;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  background: #edf2f7;
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  color: #2d3748;
+  font-weight: 500;
+}
+
+li span:last-child {
+  color: #2b6cb0;
+  font-weight: 600;
+}
