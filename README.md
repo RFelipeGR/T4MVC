@@ -6,11 +6,16 @@ La aplicación web permite calcular la comisión de ventas de vendedores en base
 ## Estructura de la Base de Datos
 - Vendedor
   
-  ![image](https://github.com/user-attachments/assets/44b3e68d-bda7-498b-9ed6-0ceb4922ed52)
+  <img width="767" height="176" alt="image" src="https://github.com/user-attachments/assets/1369ea7f-ed50-4377-a874-b9a5659fd7f5" />
+
 - Ventas
-  ![image](https://github.com/user-attachments/assets/5eca6e50-d60b-44c5-827f-afdeaaccbb71)
+
+  <img width="1431" height="174" alt="image" src="https://github.com/user-attachments/assets/61a75fc2-cf84-4d71-977c-06d292e348de" />
+
 - Reglas
-![image](https://github.com/user-attachments/assets/e4904370-cb86-4366-9aed-850d129754df)
+
+  <img width="977" height="169" alt="image" src="https://github.com/user-attachments/assets/f789cf06-1476-4cfe-9447-2516b8de44a3" />
+
 
   
 ## Instalación
@@ -28,7 +33,8 @@ La aplicación web permite calcular la comisión de ventas de vendedores en base
    ```
 2. Ingresa un rango de fechas y haz clic en "Calcular" para ver la comisión de cada vendedor en ese periodo.
    Tabla con el rango de fechas:
-![image](https://github.com/user-attachments/assets/9ffe08cc-579b-4586-a2b1-27aa757635c4)
+
+<img width="1431" height="174" alt="image" src="https://github.com/user-attachments/assets/61a75fc2-cf84-4d71-977c-06d292e348de" />
 
 
 ## Estructura del Proyecto
